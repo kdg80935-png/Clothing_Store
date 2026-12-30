@@ -33,7 +33,6 @@
 				<!-- 별점 : 라디오 5개 (누른 별까지 채워짐, JS 없음) / 수정할 때는 기존 점수에 checked -->
 				<div class="mb-3 d-flex align-items-center gap-2">
 					<div class="star-rate" data-field="rating"><c:forEach var="i" begin="1" end="5"><input type="radio" name="rvStar" id="rvStar${6 - i}" value="${6 - i}"><label for="rvStar${6 - i}">&#9733;</label></c:forEach></div>
-					<span class="small text-gray">별점을 눌러 주세요</span>
 				</div>
 				<label class="form-label small fw-bold">리뷰 내용</label>
 				<textarea class="form-control" rows="5" data-field="content" placeholder="상품에 대한 솔직한 리뷰를 남겨 주세요 (10자 이상)"></textarea>

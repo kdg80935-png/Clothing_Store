@@ -667,6 +667,7 @@ a {
 }
 
 .order-card .body {
+	position: relative;
 	display: flex;
 	gap: 16px;
 	align-items: center;
@@ -679,7 +680,9 @@ a {
 }
 
 .order-card .status {
-	width: 140px;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
 	font-weight: 700
 }
 
