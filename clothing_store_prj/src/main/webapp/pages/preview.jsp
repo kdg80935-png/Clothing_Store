@@ -6,7 +6,7 @@ pageEncoding="UTF-8" info="[확인용] 공통 화면 모음 : layout 안 fragmen
 request.setCharacterEncoding("UTF-8");
 %>
 <%--
-  [확인용 페이지] 주소 : http://localhost:포트/shop_prj/pages/preview.jsp
+  [확인용 페이지] 주소 : http://localhost:포트/clothing_store_prj/pages/preview.jsp
   - layout 안 조각을 실제 include 로 불러와서 보여줌 → JSP 를 고치면 새로고침(F5)만 하면 바로 반영
   - 모달은 아래 버튼으로 열기
   - 화면이 아니라 확인용이라 pages/user, pages/admin 밖에 둠 (경로 ../layout/...)
@@ -187,6 +187,7 @@ body{background:#e9e9e9}
 			<button type="button" class="btn btn-line" data-bs-toggle="modal" data-bs-target="#reviewWriteModal">리뷰 작성 · 수정<small>layout/modals/user/reviewWriteModal.jsp</small></button>
 			<button type="button" class="btn btn-line" data-bs-toggle="modal" data-bs-target="#inquiryModal">상품 문의<small>layout/modals/user/inquiryModal.jsp</small></button>
 			<button type="button" class="btn btn-line" data-bs-toggle="modal" data-bs-target="#termsModal">이용약관<small>layout/modals/user/termsModal.jsp</small></button>
+			<button type="button" class="btn btn-line" data-bs-toggle="modal" data-bs-target="#passwordModal">비밀번호 변경<small>layout/modals/user/passwordModal.jsp</small></button>
 		</div></div>
 		<div class="g-mgroup"><h3>관리자</h3><div class="g-mbtns">
 			<button type="button" class="btn btn-line" data-bs-toggle="modal" data-bs-target="#orderDetailModal">주문 상세<small>layout/modals/admin/orderDetailModal.jsp</small></button>
@@ -209,6 +210,7 @@ body{background:#e9e9e9}
 	<jsp:include page="../layout/modals/user/reviewWriteModal.jsp"></jsp:include>
 	<jsp:include page="../layout/modals/user/inquiryModal.jsp"></jsp:include>
 	<jsp:include page="../layout/modals/user/termsModal.jsp"></jsp:include>
+	<jsp:include page="../layout/modals/user/passwordModal.jsp"></jsp:include>
 	<jsp:include page="../layout/modals/admin/orderDetailModal.jsp"></jsp:include>
 	<jsp:include page="../layout/modals/admin/memberDetailModal.jsp"></jsp:include>
 	<jsp:include page="../layout/modals/admin/memberWithdrawModal.jsp"></jsp:include>
