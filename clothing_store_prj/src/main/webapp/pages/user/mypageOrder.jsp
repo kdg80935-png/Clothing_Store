@@ -28,12 +28,16 @@ body {
 $(function(){
 	// 뒤로가기 (‹ 마이페이지)
 	$(".mypage-top .back").attr("href", "mypage.jsp");
-
+	
 	// 버튼 -> 모달 연결
 	openModal(".order-card button:contains('주문 취소')", "#cancelDoneModal");
 	openModal(".order-card button:contains('반품 신청')", "#returnDoneModal");
 	openModal(".order-card button:contains('구매확정')", "#buyConfirmModal");
-
+	openModal(".order-card button:contains('배송 조회')", "#orderDetailModal");
+	
+	// 주문상세 -> 모달
+	openModal(".order-card .head a", "#orderDetailModal");
+	
 	// 모달 안 버튼 -> 다음 모달 연결
 	openModal("#buyConfirmModal .modal-footer .btn-dark", "#buyDoneModal");
 	openModal("#reviewWriteModal .modal-footer .btn-dark", "#reviewDoneModal");
@@ -42,6 +46,7 @@ $(function(){
 // btn 을 누르면 modal 이 열리게 하기
 function openModal(btn, modal){
 	$(btn).attr({"data-bs-toggle":"modal", "data-bs-target":modal});
+	
 }//openModal
 
 </script>
@@ -93,7 +98,8 @@ function openModal(btn, modal){
 	<jsp:include page="../../layout/modals/common/alertModal.jsp"><jsp:param name="id" value="buyDoneModal"/><jsp:param name="title" value="구매가 확정되었습니다."/><jsp:param name="msg" value="이용해 주셔서 감사합니다."/></jsp:include>
 	<jsp:include page="../../layout/modals/user/reviewWriteModal.jsp"></jsp:include>
 	<jsp:include page="../../layout/modals/common/alertModal.jsp"><jsp:param name="id" value="reviewDoneModal"/><jsp:param name="title" value="리뷰가 등록되었습니다."/><jsp:param name="msg" value="작성한 리뷰는 리뷰내역에서 볼 수 있어요."/></jsp:include>
-
+	<jsp:include page="../../layout/modals/user/orderDetailModal.jsp"></jsp:include>
+	
 	<script src="https://getbootstrap.com/docs/5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
